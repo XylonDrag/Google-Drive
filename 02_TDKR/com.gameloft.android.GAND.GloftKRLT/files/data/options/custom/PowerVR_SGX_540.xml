@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>	
+	<profile name="MEM_256.xml"/>
+	<profile name="CPU_S.xml"/>
+		
+	<!-- Adjust texture requirement -->
+	<int desc="REQUIRES RESTART" name="Max texture size" value="1024"/>		
+	
+	<!-- Add some effect for better quality -->
+	<bool desc="REQUIRES RESTART" name="Rain" value="true"/>
+</attributes>
