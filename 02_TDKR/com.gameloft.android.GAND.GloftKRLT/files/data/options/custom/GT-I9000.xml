@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>	
+	<profile name="MEM_256.xml"/>
+	<profile name="CPU_S.xml"/>
+		
+	<!-- Adjust texture requirement -->
+	<int desc="REQUIRES RESTART" name="Max texture size" value="512"/>
+	<int desc="REQUIRES RESTART" name="Mipmaps to skip" value="1"/>		
+	
+	<!-- Add some effect for better quality -->
+	<bool desc="REQUIRES RESTART" name="Rain" value="true"/>
+	
+	<!-- Enable color correction for desaturation -->
+	<bool desc="All PP effects depend on this - REQUIRES RESTART" name="Enable post processing" value="true"/>
+	<bool desc="REAL TIME" name="Post Effects - Color Correction" value="true"/>
+	<bool desc="REAL TIME" name="Post Effects - DoF" value="true"/>
+</attributes>
