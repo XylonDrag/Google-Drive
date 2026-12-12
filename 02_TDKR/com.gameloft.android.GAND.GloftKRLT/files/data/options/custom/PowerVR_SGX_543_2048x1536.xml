@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <profile name="GPU_4.xml"/>
+    <int desc="REQUIRES RESTART" name="MainRTTsScale" range="[0,100]" value="70"/>
+	<int desc="REQUIRES RESTART (in MB); 0 = don't use texture streaming" name="TextureMemoryPoolSize" value="120"/>
+</attributes>
