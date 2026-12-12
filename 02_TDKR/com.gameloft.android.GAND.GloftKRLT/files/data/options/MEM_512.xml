@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <float desc="REAL TIME (in MB)" name="Animation streaming cache size" range="[0.0,10.0]" value="3.0"/>
+	<bool desc="REQUIRES RESTART" name="SmallParticleBuffers" value="false"/>
+	<bool desc="REQUIRES RESTART" name="UseLowResHUD" value="false"/>
+	<bool desc="REQUIRES RESTART" name="UseHighResHUD" value="false"/>
+	<bool desc="Use same texture for same type actors" name="UseOneTexturePerActor" value="false"/>
+	<int desc="REQUIRES RESTART (in MB); 0 = don't use texture streaming" name="TextureMemoryPoolSize" value="90"/>
+	<int desc="REQUIRES RESTART" name="Mipmaps to skip" value="0"/>
+	<int desc="REQUIRES RESTART" name="Max texture size" value="0"/>
+</attributes>
