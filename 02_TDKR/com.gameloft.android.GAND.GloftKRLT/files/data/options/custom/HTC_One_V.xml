@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<profile name="GPU_0.xml"/>
+	<profile name="CPU_S_u800.xml"/>
+	
+	<bool desc="RESTART" name="UseDoubleBuffering" value="true"/>
+	<int desc="0=full geometry, 1=simplified geometry - REQUIRES RESTART" name="Geometry level" range="[0,1]" value="1"/>
+	<float desc="Size of streaming buffer - REQUIRES RESTART (in MB)" name="Streaming Buffer Size" range="[0.0,50.0]" value="4.75"/>	
+	
+	<bool desc="REQUIRES RESTART" name="SmallParticleBuffers" value="true"/>
+	<float desc="REAL TIME" name="ParticleDensity" range="[0.5,1.0]" value="0.3"/>
+	
+	<!-- Decrease texture quality -->
+	<int desc="REQUIRES RESTART" name="Max texture size" value="512"/>	
+	<int desc="REQUIRES RESTART" name="Mipmaps to skip" value="2"/>
+</attributes>
