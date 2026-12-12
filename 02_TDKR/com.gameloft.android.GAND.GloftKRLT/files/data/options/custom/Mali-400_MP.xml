@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<bool desc="REAL TIME" name="Alternate RTT" value="true"/>
+	<bool desc="REAL TIME" name="DynamicLightsPerPixel" value="true"/>
+	<bool desc="RESTART" name="UseDoubleBuffering" value="true"/>
+</attributes>
