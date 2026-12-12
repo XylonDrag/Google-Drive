@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <bool desc="REQUIRES RESTART" name="HardwareSkinning" value="true"/>
+    <float desc="Size of streaming buffer - REQUIRES RESTART (in MB)" name="Streaming Buffer Size" range="[0.0,50.0]" value="4.0"/>
+	<int desc="REQUIRES RESTART" name="Max texture size" value="1024"/>
+</attributes>
