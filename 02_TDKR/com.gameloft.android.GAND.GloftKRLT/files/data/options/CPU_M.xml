@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <bool desc="REQUIRES RESTART" name="Enhanced 3D sounds" value="true"/>
+    <bool desc="REQUIRES RESTART" name="Reverb" value="true"/>
+	<bool desc="REQUIRES RESTART" name="Coronas" value="true"/>
+	<float desc="REQUIRES RESTART" name="TrafficDensity" value="1"/>
+	<bool desc="REQUIRES RESTART" name="IsLowEnd" value="false"/>
+	<bool desc="REQUIRES RESTART" name="RmOnLowSFX" value="false"/>
+	<bool desc="REQUIRES RESTART" name="RmOnMedSFX" value="false"/>
+	<bool desc="REQUIRES RESTART" name="AnimationBlending" value="true"/>
+</attributes>
