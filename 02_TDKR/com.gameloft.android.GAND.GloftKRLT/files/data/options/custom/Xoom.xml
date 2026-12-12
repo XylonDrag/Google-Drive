@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<profileGPU name="GPU_0.xml"/>
+	<profileCPU name="CPU_S_u800.xml"/>
+	<profileMEM name="MEM_256.xml"/>
+	
+	<!-- Decrease texture quality -->
+	<bool desc="REQUIRES RESTART" name="UseLowResHUD" value="false"/>
+	<int desc="REQUIRES RESTART" name="Max texture size" value="1024"/>	
+</attributes>
