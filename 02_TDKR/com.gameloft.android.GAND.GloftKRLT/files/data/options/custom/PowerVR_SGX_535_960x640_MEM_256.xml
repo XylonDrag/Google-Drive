@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <profile name="CPU_S_u800.xml"/>
+    <profile name="GPU_0.xml"/>
+	<int desc="REQUIRES RESTART" name="Max texture size" value="1024"/>
+	<int desc="REQUIRES RESTART" name="CollisionCheckSplit" value="96"/>
+</attributes>
