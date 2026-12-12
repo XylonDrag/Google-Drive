@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<bool desc="REQUIRES RESTART" name="UseLowResHUD" value="false"/>
+	
+	<!-- increase texture quality -->
+	<int desc="REQUIRES RESTART" name="Mipmaps to skip" value="1"/>
+	<!-- Add some effect for better quality -->
+	<bool desc="REQUIRES RESTART" name="Rain" value="false"/>
+</attributes>
