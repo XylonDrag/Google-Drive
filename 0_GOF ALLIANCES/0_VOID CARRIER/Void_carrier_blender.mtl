@@ -1,0 +1,14 @@
+newmtl hull
+Ka 0.02 0.015 0.03
+Kd 1.0 1.0 1.0
+Ks 0.45 0.40 0.55
+Ns 90
+illum 2
+map_Kd raphael_texture.png
+newmtl glow
+Ka 0.0 0.0 0.0
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+Ke 1.0 0.12 0.55
+illum 2
+map_Kd raphael_texture.png
