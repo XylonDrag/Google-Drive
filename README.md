@@ -6,6 +6,9 @@ Files Jesse (Batman / XylonDrag) has shared from his Google Drive — games, mod
 
 Two files were too large for a single upload and are split into parts in the release — download all parts and join them in order (`cat file.part01 file.part02 ... > file`): `Groundfire-v313.apk` (3 parts) and `GOF3_APK+OBB_64bit.7z` (4 parts).
 
+
+Note: two different `actors.gla` files exist — the 209.5 MB one (`02_TDKR/actors.gla`) is the release asset `actors-209MB.gla`; the 103.2 MB one is `actors.gla`.
+
 ## Index
 
 | File | Size | Location | Drive source |
